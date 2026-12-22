@@ -26,7 +26,7 @@ I worked on configurable assistance modes for educators, context-aware guidance,
 
 > The Platypus project source code belongs to RMIT and is not included here.
 
-[Read the Platypus case study →](https://github.com/AnirudhAnil/platypus-engineering-copilot-case-study)
+[Read the Platypus case study →](https://github.com/AnirudhAnii/platypus-engineering-copilot-case-study)
 
 ### 🎵 Music Player Web Application — AWS
 
