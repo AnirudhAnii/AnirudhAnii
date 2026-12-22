@@ -12,7 +12,7 @@
 
 I'm a Master of Information Technology graduate from RMIT University (2026), with enterprise mainframe operations experience at Kyndryl and industry project experience in AI-supported web development.
 
-As a former mainframe operator, I monitored batch workloads, investigated failed jobs and incidents, and supported handovers. I'm seeking software engineering or IT operations roles.
+As a former mainframe operator, I monitored batch workloads, investigated failed jobs and incidents, and supported handovers. I'm based in Melbourne, Australia, and seeking full-time IT opportunities.
 
 ## ✨ Selected projects
 
